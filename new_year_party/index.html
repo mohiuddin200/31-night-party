@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>31st Night BBQ Party</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="fireworksCanvas"></canvas>
+
+    <div class="container">
+        <header>
+            <h1 class="glow">থার্টি ফাস্ট নাইট <br> বারবিকিউ পার্টি</h1>
+            <p class="subtitle">বন্ধুর বাড়ির ছাদে নতুন বছরকে বরণ করে নিন!</p>
+        </header>
+
+        <section class="details-card">
+            <div class="countdown-container">
+                <h2>নতুন বছর শুরু হতে বাকি</h2>
+                <div id="countdown" class="countdown">
+                    <div class="time-box">
+                        <span id="days">00</span>
+                        <small>দিন</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="hours">00</span>
+                        <small>ঘণ্টা</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="minutes">00</span>
+                        <small>মিনিট</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="seconds">00</span>
+                        <small>সেকেন্ড</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info">
+                <div class="info-item">
+                    <span class="icon">📍</span>
+                    <p><strong>স্থান:</strong> বন্ধুর বাড়ির ছাদ</p>
+                </div>
+                <div class="info-item">
+                    <span class="icon">📅</span>
+                    <p><strong>সময়:</strong> ৩১শে ডিসেম্বর, রাত ৮:০০টা</p>
+                </div>
+                <div class="info-item">
+                    <span class="icon">💵</span>
+                    <p><strong>এন্ট্রি ফি:</strong> জনপ্রতি ৫০০ টাকা</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="rsvp-section">
+            <h2>আপনার উপস্থিতি নিশ্চিত করুন</h2>
+            <form id="rsvpForm">
+                <div class="form-group">
+                    <label for="name">আপনার নাম</label>
+                    <input type="text" id="name" placeholder="আপনার নাম লিখুন" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">ফোন নম্বর</label>
+                    <input type="tel" id="phone" placeholder="017xxxxxxxx" required>
+                </div>
+                <div class="form-group">
+                    <label for="guests">অতিথি সংখ্যা</label>
+                    <select id="guests">
+                        <option value="1">১ জন</option>
+                        <option value="2">২ জন</option>
+                        <option value="3">৩ জন</option>
+                        <option value="4">৪+ জন</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-submit">আমি আসবো!</button>
+            </form>
+        </section>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>ধন্যবাদ! 🎉</h2>
+            <p>আপনার রেজিস্ট্রেশন সফল হয়েছে।</p>
+            <p>দেখা হবে পার্টিতে!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
